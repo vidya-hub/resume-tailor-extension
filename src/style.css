@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family:
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      sans-serif;
+  }
+  body {
+    @apply text-slate-900;
+  }
+}
+
+@layer components {
+  /* Form controls */
+  .input {
+    @apply w-full rounded-md border border-slate-300 px-3 py-1.5 text-sm
+      focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500
+      placeholder:text-slate-400 bg-white;
+  }
+  .input-mini {
+    @apply w-full rounded border border-slate-300 px-1.5 py-1 text-[11px]
+      focus:outline-none focus:ring-1 focus:ring-indigo-500 focus:border-indigo-500
+      placeholder:text-slate-400 bg-white;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center gap-1.5 rounded-md bg-indigo-600 text-white
+      px-3 py-1.5 text-xs font-medium hover:bg-indigo-700 active:bg-indigo-800
+      disabled:bg-slate-300 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center gap-1.5 rounded-md border border-slate-300
+      bg-white text-slate-700 px-3 py-1.5 text-xs font-medium
+      hover:bg-slate-50 active:bg-slate-100
+      disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-danger {
+    @apply inline-flex items-center gap-1.5 rounded-md bg-rose-600 text-white
+      px-3 py-1.5 text-xs font-medium hover:bg-rose-700 active:bg-rose-800
+      disabled:bg-slate-300 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-mini {
+    @apply inline-flex items-center gap-1 rounded border border-slate-300
+      bg-white text-slate-700 px-1.5 py-0.5 text-[10px] font-medium
+      hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed
+      transition-colors;
+  }
+
+  /* Markdown preview (cover letter viewer) */
+  .md-preview {
+    @apply text-slate-800 leading-relaxed;
+    font-family:
+      "Charter",
+      "Georgia",
+      ui-serif,
+      Cambria,
+      serif;
+    font-size: 15px;
+  }
+  .md-preview h1 {
+    @apply text-2xl font-bold mt-6 mb-3 text-slate-900;
+  }
+  .md-preview h2 {
+    @apply text-xl font-semibold mt-5 mb-2 text-slate-900;
+  }
+  .md-preview h3 {
+    @apply text-base font-semibold mt-4 mb-2 text-slate-900;
+  }
+  .md-preview p {
+    @apply my-3;
+  }
+  .md-preview ul,
+  .md-preview ol {
+    @apply my-3 pl-6;
+  }
+  .md-preview ul {
+    @apply list-disc;
+  }
+  .md-preview ol {
+    @apply list-decimal;
+  }
+  .md-preview li {
+    @apply my-1;
+  }
+  .md-preview a {
+    @apply text-indigo-700 underline underline-offset-2 hover:text-indigo-900;
+  }
+  .md-preview code {
+    @apply px-1 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-[0.9em];
+  }
+  .md-preview strong {
+    @apply font-semibold text-slate-900;
+  }
+  .md-preview em {
+    @apply italic;
+  }
+}
